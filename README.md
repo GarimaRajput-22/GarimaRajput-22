@@ -168,7 +168,7 @@ Business questions answered with SQL on a **12-table retail database**:
 - Insights on revenue trends, top products and customers, employee performance, shipping, and low-stock items
 
 <p align="center">
-  <a href="https://github.com/GarimaRajput-22/Retail_Sales_Analysis."><img src="https://img.shields.io/badge/VIEW_REPOSITORY-RETAIL_SALES_ANALYSIS-4479A1?style=for-the-badge&logo=github&logoColor=white&labelColor=4d4d4d" alt="View Retail Sales Analysis repository"></a>
+  <a href="https://github.com/GarimaRajput-22/Retail_Sales_Analysis"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-RETAIL_SALES_ANALYSIS-4479A1?style=for-the-badge&logo=github&logoColor=white&labelColor=4d4d4d" alt="View Retail Sales Analysis repository"></a>
 </p>
 
 <p align="center">
@@ -203,5 +203,4 @@ I'm open to **data analyst opportunities and internships**. Feel free to reach o
 </p>
 
 <p align="center"><i>"Without data, you're just another person with an opinion."</i></p>
-
 

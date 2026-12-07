@@ -89,7 +89,7 @@ An interactive dashboard analyzing six years of sales, profit, returns, and targ
 </p>
 
 <p align="center">
-  <img src="Nexora_Dashboard.png" alt="Nexora Retail Solutions sales dashboard in Excel" width="85%">
+  <img src="Nexora_Analysis_Dashboard.png" alt="Nexora Retail Solutions sales dashboard in Excel" width="85%">
 </p>
 
 ---
